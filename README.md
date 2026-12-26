@@ -44,3 +44,14 @@ Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING
 ## Licence
 
 Unless a file says otherwise, this project is licensed under the MIT Licence. See [LICENSE](LICENSE).
+
+
+## Run the educational logic tests
+
+Python 3 is required; the reference model uses only the Python standard library.
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+These tests verify the repository's educational Python reference model only. They do not test a PLC, electrical circuit, or physical machine.
