@@ -19,7 +19,7 @@ Free, beginner-friendly learning resources for PLC and industrial automation con
 1. PLC fundamentals and scan cycle
 2. Digital inputs and outputs
 3. Sensors and actuators
-4. Start/stop and seal-in logic
+4. [Start/stop latch (conceptual example)](examples/basic-start-stop-latch/README.md)
 5. Interlocks, fault handling, and reset concepts
 6. Pick-and-place sequence: requirements and state diagram
 7. Siemens LOGO! and S7-1200: platform-specific notes (clearly labelled)
