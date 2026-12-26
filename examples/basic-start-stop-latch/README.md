@@ -68,3 +68,18 @@ Record the simulator or test environment and observed results before describing 
 ## Platform adaptations
 
 A future platform-specific page may show how to express the same state model in a particular PLC environment. It must identify the controller and software version, preserve the signal meanings above, and include tested simulation steps. Do not copy proprietary vendor documentation into this repository.
+
+
+## Runnable Python reference model
+
+The repository includes a small Python function that implements the same next-state equation. It is an educational reference model only; it does not connect to a PLC or control hardware.
+
+From the repository root, run the standard-library tests:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The six tests cover setting the run command, retaining it after Start is released, clearing it when the stop condition is unhealthy, blocking Start while unhealthy, preventing automatic restart in the model, and rejecting non-boolean inputs.
+
+These tests verify the Python model, not a PLC program or physical machine.
