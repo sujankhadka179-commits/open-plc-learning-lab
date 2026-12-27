@@ -22,8 +22,9 @@ Free, beginner-friendly learning resources for PLC and industrial automation con
 4. [Start/stop latch (conceptual example)](examples/basic-start-stop-latch/README.md)
 5. Interlocks, fault handling, and reset concepts
 6. Pick-and-place sequence: requirements and state diagram
-7. Siemens LOGO! and S7-1200: platform-specific notes (clearly labelled)
-8. Testing, simulation, and documentation
+7. [S7-1500 VARIANT sensor diagnostics design note](docs/s7-1500-variant-sensor-diagnostics.md)
+8. Siemens LOGO! and S7-1200: platform-specific notes (clearly labelled)
+9. Testing, simulation, and documentation
 
 ## Repository structure
 
